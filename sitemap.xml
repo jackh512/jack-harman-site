@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+ <url>
+  <loc>https://jack-harman.com/</loc>
+  <image:image><image:loc>https://jack-harman.com/jack-harman-portrait-bench.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/jack-harman-portrait-steps.jpg</image:loc></image:image>
+ </url>
+ <url>
+  <loc>https://jack-harman.com/student.html</loc>
+  <image:image><image:loc>https://jack-harman.com/university-of-miami-u-statue.jpg</image:loc></image:image>
+ </url>
+ <url>
+  <loc>https://jack-harman.com/professional.html</loc>
+  <image:image><image:loc>https://jack-harman.com/jack-harman-portrait-column.jpg</image:loc></image:image>
+ </url>
+ <url>
+  <loc>https://jack-harman.com/entrepreneur.html</loc>
+  <image:image><image:loc>https://jack-harman.com/custom-hub-screen-printing.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/tipsy-towers-game-night.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/mvmnt-app-planning-session.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/junior-distribution-warehouse.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/custom-hub-print-run.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/tipsy-towers-case-of-games.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/tipsy-towers-inventory-day.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jack-harman.com/junior-distribution-pallets.jpg</image:loc></image:image>
+ </url>
+ <url>
+  <loc>https://jack-harman.com/blog.html</loc>
+ </url>
+ <url>
+  <loc>https://jack-harman.com/contact.html</loc>
+  <image:image><image:loc>https://jack-harman.com/jack-harman-portrait-autumn.jpg</image:loc></image:image>
+ </url>
+</urlset>
